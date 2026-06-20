@@ -1,6 +1,5 @@
 # WebDefenderClient
 
-
 WebDefenderClient 是一个面向 Android x86_64 环境的 URL 防护客户端。程序通过 `tcpdump` 抓取 TCP 流量，解析 HTTP Host/URL 与 HTTPS SNI，将发现的 URL 提交到 WebDefender 服务端检测，并根据检测结果维护本地缓存与 hosts 拦截策略。
 
 ## 功能概览
@@ -246,4 +245,4 @@ http://192.168.43.220:5000/api/url/check
 - `hosts_path` 默认是 `/system/etc/hosts`。
 - 当前项目更适合在 Android NDK 风格环境构建运行，不适合 Windows 原生直接运行。
 - 如果 release 目录中缺少 `tcpdump/tcpdump`，主程序无法开始抓包。
-
+- 该项目存在一定局限性，功能受限，效果欠佳，现在已经废弃。
